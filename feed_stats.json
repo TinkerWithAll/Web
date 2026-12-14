@@ -1,13 +1,8 @@
 {
   "https://thehackernews.com/feeds/posts/default": {
-    "total_all_time": 15985,
-    "matched_all_time": 5664,
+    "total_all_time": 16035,
+    "matched_all_time": 5681,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 50,
-        "matched": 12
-      },
       {
         "date": "2026-09-13",
         "total": 50,
@@ -452,21 +447,21 @@
         "date": "2026-12-13",
         "total": 50,
         "matched": 16
+      },
+      {
+        "date": "2026-12-13",
+        "total": 50,
+        "matched": 17
       }
     ],
     "last_run_date": "2026-12-13",
     "last_run_total": 50,
-    "last_run_matched": 16
+    "last_run_matched": 17
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-    "total_all_time": 16035,
-    "matched_all_time": 5681,
+    "total_all_time": 16085,
+    "matched_all_time": 5698,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 50,
-        "matched": 12
-      },
       {
         "date": "2026-09-13",
         "total": 50,
@@ -911,21 +906,21 @@
         "date": "2026-12-13",
         "total": 50,
         "matched": 16
+      },
+      {
+        "date": "2026-12-13",
+        "total": 50,
+        "matched": 17
       }
     ],
     "last_run_date": "2026-12-13",
     "last_run_total": 50,
-    "last_run_matched": 16
+    "last_run_matched": 17
   },
   "https://krebsonsecurity.com/feed/": {
-    "total_all_time": 1690,
-    "matched_all_time": 1497,
+    "total_all_time": 1695,
+    "matched_all_time": 1502,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 4,
-        "matched": 4
-      },
       {
         "date": "2026-09-13",
         "total": 3,
@@ -1363,6 +1358,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 5,
+        "matched": 5
+      },
+      {
+        "date": "2026-12-13",
         "total": 5,
         "matched": 5
       },
@@ -1769,11 +1769,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -2210,6 +2205,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -2482,11 +2482,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -2930,6 +2925,11 @@
         "date": "2026-12-13",
         "total": 0,
         "matched": 0
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
@@ -2937,14 +2937,9 @@
     "last_run_matched": 0
   },
   "https://helpnetsecurity.com/feed/": {
-    "total_all_time": 2910,
-    "matched_all_time": 918,
+    "total_all_time": 2920,
+    "matched_all_time": 921,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 10,
-        "matched": 4
-      },
       {
         "date": "2026-09-13",
         "total": 10,
@@ -3389,21 +3384,21 @@
         "date": "2026-12-13",
         "total": 10,
         "matched": 2
+      },
+      {
+        "date": "2026-12-13",
+        "total": 10,
+        "matched": 3
       }
     ],
     "last_run_date": "2026-12-13",
     "last_run_total": 10,
-    "last_run_matched": 2
+    "last_run_matched": 3
   },
   "https://www.zdnet.com/topic/security/rss.xml": {
-    "total_all_time": 6572,
-    "matched_all_time": 245,
+    "total_all_time": 6596,
+    "matched_all_time": 246,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
       {
         "date": "2026-09-13",
         "total": 0,
@@ -3841,6 +3836,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 24,
+        "matched": 1
+      },
+      {
+        "date": "2026-12-13",
         "total": 24,
         "matched": 1
       },
@@ -4113,11 +4113,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -4561,6 +4556,11 @@
         "date": "2026-12-13",
         "total": 0,
         "matched": 0
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
@@ -4568,14 +4568,9 @@
     "last_run_matched": 0
   },
   "https://www.infosecurity-magazine.com/rss/news/": {
-    "total_all_time": 34657,
-    "matched_all_time": 10496,
+    "total_all_time": 34767,
+    "matched_all_time": 10528,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 99,
-        "matched": 31
-      },
       {
         "date": "2026-09-13",
         "total": 95,
@@ -5020,11 +5015,16 @@
         "date": "2026-12-13",
         "total": 114,
         "matched": 33
+      },
+      {
+        "date": "2026-12-13",
+        "total": 110,
+        "matched": 32
       }
     ],
     "last_run_date": "2026-12-13",
-    "last_run_total": 114,
-    "last_run_matched": 33
+    "last_run_total": 110,
+    "last_run_matched": 32
   },
   "https://www.scmagazine.com/rss": {
     "total_all_time": 480,
@@ -6301,11 +6301,6 @@
     "matched_all_time": 88,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -6742,6 +6737,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -7268,11 +7268,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -7709,6 +7704,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -7981,11 +7981,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -8429,6 +8424,11 @@
         "date": "2026-12-13",
         "total": 0,
         "matched": 0
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
@@ -8436,14 +8436,9 @@
     "last_run_matched": 0
   },
   "https://securelist.com/feed/": {
-    "total_all_time": 2676,
-    "matched_all_time": 2375,
+    "total_all_time": 2686,
+    "matched_all_time": 2383,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 7,
-        "matched": 7
-      },
       {
         "date": "2026-09-13",
         "total": 6,
@@ -8881,6 +8876,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 10,
+        "matched": 8
+      },
+      {
+        "date": "2026-12-13",
         "total": 10,
         "matched": 8
       },
@@ -9661,11 +9661,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -10102,6 +10097,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -10628,11 +10628,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -11069,6 +11064,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -11595,11 +11595,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -12043,6 +12038,11 @@
         "date": "2026-12-13",
         "total": 0,
         "matched": 0
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
@@ -12307,11 +12307,6 @@
     "total_all_time": 0,
     "matched_all_time": 0,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
       {
         "date": "2026-09-13",
         "total": 0,
@@ -12749,6 +12744,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -13275,11 +13275,6 @@
     "matched_all_time": 29,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 1,
-        "matched": 1
-      },
-      {
         "date": "2026-09-13",
         "total": 1,
         "matched": 1
@@ -13716,6 +13711,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -15004,11 +15004,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -15452,6 +15447,11 @@
         "date": "2026-12-13",
         "total": 0,
         "matched": 0
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
@@ -15459,14 +15459,9 @@
     "last_run_matched": 0
   },
   "https://darkreading.com/rss.xml": {
-    "total_all_time": 15800,
-    "matched_all_time": 3755,
+    "total_all_time": 15850,
+    "matched_all_time": 3762,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 50,
-        "matched": 18
-      },
       {
         "date": "2026-09-13",
         "total": 50,
@@ -15911,6 +15906,11 @@
         "date": "2026-12-13",
         "total": 50,
         "matched": 7
+      },
+      {
+        "date": "2026-12-13",
+        "total": 50,
+        "matched": 7
       }
     ],
     "last_run_date": "2026-12-13",
@@ -15918,14 +15918,9 @@
     "last_run_matched": 7
   },
   "https://darkwebinformer.com/rss/": {
-    "total_all_time": 4815,
-    "matched_all_time": 4561,
+    "total_all_time": 4830,
+    "matched_all_time": 4576,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 15,
-        "matched": 15
-      },
       {
         "date": "2026-09-13",
         "total": 15,
@@ -16370,6 +16365,11 @@
         "date": "2026-12-13",
         "total": 15,
         "matched": 15
+      },
+      {
+        "date": "2026-12-13",
+        "total": 15,
+        "matched": 15
       }
     ],
     "last_run_date": "2026-12-13",
@@ -16377,14 +16377,9 @@
     "last_run_matched": 15
   },
   "https://news.sophos.com/en-us/feed": {
-    "total_all_time": 2901,
-    "matched_all_time": 650,
+    "total_all_time": 2910,
+    "matched_all_time": 656,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 9,
-        "matched": 2
-      },
       {
         "date": "2026-09-13",
         "total": 9,
@@ -16822,6 +16817,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 9,
+        "matched": 6
+      },
+      {
+        "date": "2026-12-13",
         "total": 9,
         "matched": 6
       },
@@ -16840,11 +16840,6 @@
     "matched_all_time": 666,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -17288,21 +17283,21 @@
         "date": "2026-12-13",
         "total": 10,
         "matched": 3
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
-    "last_run_total": 10,
-    "last_run_matched": 3
+    "last_run_total": 0,
+    "last_run_matched": 0
   },
   "https://cyble.com/feed": {
     "total_all_time": 2534,
     "matched_all_time": 2241,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 10,
-        "matched": 9
-      },
       {
         "date": "2026-09-13",
         "total": 9,
@@ -17747,11 +17742,16 @@
         "date": "2026-12-13",
         "total": 10,
         "matched": 8
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
-    "last_run_total": 10,
-    "last_run_matched": 8
+    "last_run_total": 0,
+    "last_run_matched": 0
   },
   "https://itsecurityguru.org/feed": {
     "total_all_time": 490,
@@ -18012,11 +18012,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -18460,6 +18455,11 @@
         "date": "2026-12-13",
         "total": 0,
         "matched": 0
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
@@ -18467,14 +18467,9 @@
     "last_run_matched": 0
   },
   "https://csoonline.com/feed": {
-    "total_all_time": 6420,
-    "matched_all_time": 4640,
+    "total_all_time": 6440,
+    "matched_all_time": 4658,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 20,
-        "matched": 14
-      },
       {
         "date": "2026-09-13",
         "total": 20,
@@ -18912,6 +18907,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 20,
+        "matched": 18
+      },
+      {
+        "date": "2026-12-13",
         "total": 20,
         "matched": 18
       },
@@ -18929,11 +18929,6 @@
     "total_all_time": 2530,
     "matched_all_time": 946,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
       {
         "date": "2026-09-13",
         "total": 10,
@@ -19378,11 +19373,16 @@
         "date": "2026-12-13",
         "total": 10,
         "matched": 5
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
-    "last_run_total": 10,
-    "last_run_matched": 5
+    "last_run_total": 0,
+    "last_run_matched": 0
   },
   "https://krebsonsecurity.com/feed": {
     "total_all_time": 43,
@@ -20200,11 +20200,6 @@
     "matched_all_time": 64,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -20641,6 +20636,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -21167,11 +21167,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -21608,6 +21603,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -21622,14 +21622,9 @@
     "last_run_matched": 0
   },
   "https://thecyberpost.com/feed": {
-    "total_all_time": 3127,
-    "matched_all_time": 2669,
+    "total_all_time": 3134,
+    "matched_all_time": 2675,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 10,
-        "matched": 9
-      },
       {
         "date": "2026-09-13",
         "total": 10,
@@ -22074,11 +22069,16 @@
         "date": "2026-12-13",
         "total": 10,
         "matched": 9
+      },
+      {
+        "date": "2026-12-13",
+        "total": 7,
+        "matched": 6
       }
     ],
     "last_run_date": "2026-12-13",
-    "last_run_total": 10,
-    "last_run_matched": 9
+    "last_run_total": 7,
+    "last_run_matched": 6
   },
   "https://cybersafe.news/feed": {
     "total_all_time": 445,
@@ -22642,11 +22642,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -23083,6 +23078,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -23101,11 +23101,6 @@
     "matched_all_time": 64,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -23542,6 +23537,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -23556,14 +23556,9 @@
     "last_run_matched": 0
   },
   "https://cyberinsider.com/feed": {
-    "total_all_time": 3180,
-    "matched_all_time": 1029,
+    "total_all_time": 3190,
+    "matched_all_time": 1032,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 10,
-        "matched": 3
-      },
       {
         "date": "2026-09-13",
         "total": 10,
@@ -24008,6 +24003,11 @@
         "date": "2026-12-13",
         "total": 10,
         "matched": 3
+      },
+      {
+        "date": "2026-12-13",
+        "total": 10,
+        "matched": 3
       }
     ],
     "last_run_date": "2026-12-13",
@@ -24015,14 +24015,9 @@
     "last_run_matched": 3
   },
   "https://esecurityplanet.com/feed": {
-    "total_all_time": 3210,
-    "matched_all_time": 2403,
+    "total_all_time": 3220,
+    "matched_all_time": 2409,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 10,
-        "matched": 10
-      },
       {
         "date": "2026-09-13",
         "total": 10,
@@ -24460,6 +24455,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 10,
+        "matched": 6
+      },
+      {
+        "date": "2026-12-13",
         "total": 10,
         "matched": 6
       },
@@ -24781,11 +24781,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -25222,6 +25217,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -25494,11 +25494,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -25935,6 +25930,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -25949,14 +25949,9 @@
     "last_run_matched": 0
   },
   "https://nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/spotlight/cybersecurity/rss.xml": {
-    "total_all_time": 3126,
-    "matched_all_time": 889,
+    "total_all_time": 3136,
+    "matched_all_time": 893,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 10,
-        "matched": 5
-      },
       {
         "date": "2026-09-13",
         "total": 10,
@@ -26401,21 +26396,21 @@
         "date": "2026-12-13",
         "total": 10,
         "matched": 5
+      },
+      {
+        "date": "2026-12-13",
+        "total": 10,
+        "matched": 4
       }
     ],
     "last_run_date": "2026-12-13",
     "last_run_total": 10,
-    "last_run_matched": 5
+    "last_run_matched": 4
   },
   "https://techcrunch.com/tag/cybersecurity/feed": {
-    "total_all_time": 6360,
-    "matched_all_time": 2051,
+    "total_all_time": 6380,
+    "matched_all_time": 2055,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 20,
-        "matched": 8
-      },
       {
         "date": "2026-09-13",
         "total": 20,
@@ -26853,6 +26848,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 20,
+        "matched": 4
+      },
+      {
+        "date": "2026-12-13",
         "total": 20,
         "matched": 4
       },
@@ -27125,11 +27125,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -27566,6 +27561,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -28092,11 +28092,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -28533,6 +28528,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -29313,11 +29313,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -29761,6 +29756,11 @@
         "date": "2026-12-13",
         "total": 0,
         "matched": 0
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
@@ -29768,14 +29768,9 @@
     "last_run_matched": 0
   },
   "https://welivesecurity.com/en/rss": {
-    "total_all_time": 3261,
+    "total_all_time": 3264,
     "matched_all_time": 412,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 6,
-        "matched": 1
-      },
       {
         "date": "2026-09-13",
         "total": 6,
@@ -30220,10 +30215,15 @@
         "date": "2026-12-13",
         "total": 4,
         "matched": 0
+      },
+      {
+        "date": "2026-12-13",
+        "total": 3,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
-    "last_run_total": 4,
+    "last_run_total": 3,
     "last_run_matched": 0
   },
   "https://securityweek.com/rss": {
@@ -30485,11 +30485,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -30926,6 +30921,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -33484,11 +33484,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -33925,6 +33920,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -34197,11 +34197,6 @@
     "matched_all_time": 11,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -34645,6 +34640,11 @@
         "date": "2026-12-13",
         "total": 0,
         "matched": 0
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
@@ -34652,14 +34652,9 @@
     "last_run_matched": 0
   },
   "https://blog.cloudflare.com/tag/security/rss/": {
-    "total_all_time": 2025,
-    "matched_all_time": 1288,
+    "total_all_time": 2036,
+    "matched_all_time": 1296,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 2,
-        "matched": 1
-      },
       {
         "date": "2026-09-13",
         "total": 2,
@@ -35104,11 +35099,16 @@
         "date": "2026-12-13",
         "total": 12,
         "matched": 9
+      },
+      {
+        "date": "2026-12-13",
+        "total": 11,
+        "matched": 8
       }
     ],
     "last_run_date": "2026-12-13",
-    "last_run_total": 12,
-    "last_run_matched": 9
+    "last_run_total": 11,
+    "last_run_matched": 8
   },
   "https://blog.torproject.org/rss.xml": {
     "total_all_time": 292,
@@ -36131,11 +36131,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -36572,6 +36567,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -39892,11 +39892,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -40333,6 +40328,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -40605,11 +40605,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -41053,6 +41048,11 @@
         "date": "2026-12-13",
         "total": 0,
         "matched": 0
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
@@ -41060,14 +41060,9 @@
     "last_run_matched": 0
   },
   "https://www.paloaltonetworks.com/blog/rss": {
-    "total_all_time": 2594,
-    "matched_all_time": 2215,
+    "total_all_time": 2603,
+    "matched_all_time": 2224,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 6,
-        "matched": 6
-      },
       {
         "date": "2026-09-13",
         "total": 0,
@@ -41507,6 +41502,11 @@
         "date": "2026-12-12",
         "total": 10,
         "matched": 10
+      },
+      {
+        "date": "2026-12-13",
+        "total": 9,
+        "matched": 9
       },
       {
         "date": "2026-12-13",
@@ -43555,11 +43555,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -43996,6 +43991,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -45538,11 +45538,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -45979,6 +45974,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -46251,11 +46251,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -46699,6 +46694,11 @@
         "date": "2026-12-13",
         "total": 0,
         "matched": 0
+      },
+      {
+        "date": "2026-12-13",
+        "total": 0,
+        "matched": 0
       }
     ],
     "last_run_date": "2026-12-13",
@@ -46963,11 +46963,6 @@
     "total_all_time": 0,
     "matched_all_time": 0,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
       {
         "date": "2026-09-13",
         "total": 0,
@@ -47405,6 +47400,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -49963,11 +49963,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -50404,6 +50399,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -52962,11 +52962,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -53403,6 +53398,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -55707,11 +55707,6 @@
     "matched_all_time": 0,
     "runs": [
       {
-        "date": "2026-09-12",
-        "total": 0,
-        "matched": 0
-      },
-      {
         "date": "2026-09-13",
         "total": 0,
         "matched": 0
@@ -56148,6 +56143,11 @@
       },
       {
         "date": "2026-12-12",
+        "total": 0,
+        "matched": 0
+      },
+      {
+        "date": "2026-12-13",
         "total": 0,
         "matched": 0
       },
@@ -56162,14 +56162,9 @@
     "last_run_matched": 0
   },
   "https://www.greynoise.io/blog/rss.xml": {
-    "total_all_time": 1122,
-    "matched_all_time": 194,
+    "total_all_time": 1127,
+    "matched_all_time": 195,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 4,
-        "matched": 1
-      },
       {
         "date": "2026-09-13",
         "total": 4,
@@ -56614,6 +56609,11 @@
         "date": "2026-12-13",
         "total": 5,
         "matched": 1
+      },
+      {
+        "date": "2026-12-13",
+        "total": 5,
+        "matched": 1
       }
     ],
     "last_run_date": "2026-12-13",
@@ -56621,14 +56621,9 @@
     "last_run_matched": 1
   },
   "https://www.databreaches.net/feed/": {
-    "total_all_time": 3100,
-    "matched_all_time": 2324,
+    "total_all_time": 3110,
+    "matched_all_time": 2331,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 10,
-        "matched": 10
-      },
       {
         "date": "2026-09-13",
         "total": 10,
@@ -57073,6 +57068,11 @@
         "date": "2026-12-13",
         "total": 10,
         "matched": 7
+      },
+      {
+        "date": "2026-12-13",
+        "total": 10,
+        "matched": 7
       }
     ],
     "last_run_date": "2026-12-13",
@@ -57080,14 +57080,9 @@
     "last_run_matched": 7
   },
   "https://www.bleepingcomputer.com/feed/": {
-    "total_all_time": 4440,
-    "matched_all_time": 1528,
+    "total_all_time": 4455,
+    "matched_all_time": 1533,
     "runs": [
-      {
-        "date": "2026-09-12",
-        "total": 15,
-        "matched": 6
-      },
       {
         "date": "2026-09-13",
         "total": 15,
@@ -57532,10 +57527,15 @@
         "date": "2026-12-13",
         "total": 15,
         "matched": 6
+      },
+      {
+        "date": "2026-12-13",
+        "total": 15,
+        "matched": 5
       }
     ],
     "last_run_date": "2026-12-13",
     "last_run_total": 15,
-    "last_run_matched": 6
+    "last_run_matched": 5
   }
 }
